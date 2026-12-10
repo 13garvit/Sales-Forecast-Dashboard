@@ -77,18 +77,6 @@ The project follows a simple time-series trend forecasting workflow:
 
 **Note:** This implementation uses a linear trend model as a forecasting baseline. It does not explicitly model seasonality, holidays, or external business factors.
 
----
-
-## 📊 Dashboard Preview
-
-Add your dashboard screenshots to a folder named `screenshots/` in the repository.
-
-Suggested screenshots:
-
-- Dashboard overview
-- Historical monthly sales trend
-- 12-month revenue forecast
-- Forecast data table and business insights
 
 ---
 
